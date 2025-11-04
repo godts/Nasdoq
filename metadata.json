@@ -1,0 +1,5 @@
+{
+  "name": "NASDAQ Time Converter",
+  "description": "A sleek and modern web application that displays NASDAQ trading hours (pre-market, regular, and after-hours) and converts them to the user's local time. It features real-time clocks for both NASDAQ (ET) and local timezones, along with a dynamic status indicator showing whether the market is currently open, closed, or in an extended trading session.",
+  "requestFramePermissions": []
+}
